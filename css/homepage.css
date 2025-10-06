@@ -16,7 +16,7 @@ body {
     align-self: center;
     border: 1px solid black;
     position: sticky;
-    width: 97.5%;
+    width: 100%;
     top: 0;
     z-index: 100;
     background: linear-gradient(135deg, #f5f5dc 0%, #d2b48c 50%);
