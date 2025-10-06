@@ -1,0 +1,131 @@
+ * {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+body {
+    display: grid;
+    grid-template-rows: repeat(15, 7vw);
+    background: linear-gradient(135deg, #f5f5dc 0%, #d2b48c 50%);
+    font-family: Arial, sans-serif;
+}
+
+.nav {
+    display: flex;
+    align-self: center;
+    border: 1px solid black;
+    position: sticky;
+    width: 97.5%;
+    top: 0;
+    background: linear-gradient(135deg, #f5f5dc 0%, #d2b48c 50%);
+    padding: 1vh 2vh;
+}
+
+.pages {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    width: 100%;
+    height: 100%;
+    gap: 3vh;
+}
+
+.pages ul {
+    display: flex;
+    gap: 3vh;
+    align-items: end;
+    margin-right: 5vh;
+}
+
+.pages li {
+    list-style: none;
+}
+
+.pages li a {
+    text-decoration: none;
+    font-size: 1.4em;
+    color: #3b2c19;
+    transition: 0.3s ease;
+}
+
+.pages li a:not(.active):hover {
+    transform: translateY(-6vh);
+    text-shadow: 2px 2px 5px beige;
+}
+
+.pages li a.active {
+    color: #685843;
+    font-weight: bold;
+}
+
+#heading {
+    display: flex;
+    justify-content: start;
+    width: 50%;
+    align-items: center;
+
+}
+
+#heading h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 5vh;
+    justify-self: start;
+}
+
+.pages img {
+    width: 17vh;
+    height: auto;
+    z-index: 1;
+    margin-right: 5vh;
+}
+ .hero {
+     grid-row: 2 / 14;
+     border: 1px solid black;
+     background: linear-gradient(to right, #f5f5dc, #e0dcbf);
+     padding: 4vh;
+ }
+
+ main{
+    margin-top: 10vh;
+ }
+
+ form {
+    margin-top: 3vh;
+     display: flex;
+     flex-direction: column;
+     gap: 1vh;
+     max-width: 400px;
+ }
+
+ input,
+ textarea,
+ button {
+     padding: 0.8em;
+     border: 1px solid #685843;
+     border-radius: 5px;
+ }
+
+ button {
+     background: #685843;
+     color: white;
+     cursor: pointer;
+     transition: 0.3s;
+ }
+
+ button:hover {
+     background: #3b2c19;
+     transform: translateY(-2vh);
+ }
+
+ .footer {
+     grid-row: 14 / 16;
+     border: 1px solid black;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     text-align: center;
+     font-size: 1em;
+     background: #b39977 ;
+     padding: 1em;
+ }
